@@ -536,10 +536,10 @@
       <h2>Demander mon scan gratuit</h2>
       <p class="intro">Quelques informations suffisent pour démarrer le scan. Réponse claire : admissible ou non, et ordre de grandeur des sommes en jeu.</p>
       <div class="form-carte">
-        <form action="https://formsubmit.co/contact@tarifretour.com" method="post">
-          <input type="hidden" name="_subject" value="Demande de scan gratuit : TarifRetour">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="subject" value="Demande de scan gratuit : TarifRetour">
+          <input type="hidden" name="access_key" value="79463f10-6e7c-4c7d-8631-356a67e5a52f">
+          <input type="hidden" name="redirect" value="https://tarifretour.com/">
           <div>
             <label for="entreprise">Nom de l'entreprise</label>
             <input type="text" id="entreprise" name="entreprise" required>
