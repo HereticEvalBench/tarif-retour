@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TarifRetour : les tarifs IEEPA payés aux États-Unis peuvent revenir aux PME canadiennes</title>
+<meta name="description" content="TarifRetour aide les PME canadiennes à récupérer les tarifs IEEPA remboursables depuis la décision de la Cour suprême des États-Unis du 20 février 2026. Scan d'admissibilité gratuit, frais de 7 % seulement si un remboursement est obtenu.">
+<link rel="canonical" href="https://tarifretour.com/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="TarifRetour">
+<meta property="og:title" content="TarifRetour : les tarifs IEEPA payés aux États-Unis peuvent revenir aux PME canadiennes">
+<meta property="og:description" content="Scan d'admissibilité gratuit, dossier de remboursement préparé, frais de 7 % seulement si un remboursement est obtenu. 0 $ d'avance.">
+<meta property="og:url" content="https://tarifretour.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TarifRetour : les tarifs IEEPA payés aux États-Unis peuvent revenir aux PME canadiennes">
+<meta name="twitter:description" content="Scan d'admissibilité gratuit, dossier de remboursement préparé, frais de 7 % seulement si un remboursement est obtenu. 0 $ d'avance.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "TarifRetour",
+  "url": "https://tarifretour.com/",
+  "description": "TarifRetour aide les PME canadiennes à récupérer les tarifs IEEPA remboursables depuis la décision de la Cour suprême des États-Unis du 20 février 2026. Scan d'admissibilité gratuit, dossier de remboursement préparé, remboursement versé par les douanes américaines directement à l'entreprise.",
+  "areaServed": "CA",
+  "inLanguage": "fr-CA",
+  "provider": {
+    "@type": "Organization",
+    "name": "TarifRetour",
+    "url": "https://tarifretour.com/",
+    "email": "contact@tarifretour.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "description": "Scan d'admissibilité gratuit. Frais de service de 7 % des sommes effectivement remboursées, seulement si un remboursement est obtenu. 0 $ d'avance.",
+    "priceCurrency": "CAD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr-CA",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Le scan est vraiment gratuit ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Oui. Le scan dit si l'entreprise est admissible et donne un ordre de grandeur. Aucune facture n'existe avant un remboursement réel." }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il si la demande est refusée ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Aucun frais. Les 7 % ne s'appliquent qu'aux sommes effectivement remboursées." }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il changer de courtier en douane ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Non. Le dossier se monte avec les documents existants, et le courtier actuel de l'entreprise peut rester impliqué du début à la fin." }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels documents faut-il fournir pour le scan ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Le nom légal de l'entreprise, la période des envois aux États-Unis, et, si possible, un exemple de document d'entrée douanière américaine (formulaire 7501 ou relevé du courtier). Le scan part de là." }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps prend un remboursement ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Les délais de traitement des douanes américaines varient selon les dossiers. Le scan donne une fourchette réaliste selon la situation de l'entreprise, sans promesse de date." }
+    },
+    {
+      "@type": "Question",
+      "name": "Les données de l'entreprise restent-elles confidentielles ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Oui. Les informations transmises servent uniquement au scan et, le cas échéant, au dossier de remboursement." }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --fond: #ffffff;
+    --fond-doux: #f3f5f7;
+    --texte: #1d2731;
+    --texte-doux: #52616e;
+    --bordure: #dbe1e7;
+    --marine: #16324a;
+    --marine-fonce: #0f2438;
+    --marine-doux: #e9eff4;
+    --rayon: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    line-height: 1.65;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .conteneur { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* En-tête */
+  header {
+    background: var(--fond);
+    border-bottom: 1px solid var(--bordure);
+  }
+  .barre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .marque {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--marine);
+  }
+  .marque .sigle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background: var(--marine);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 800;
+    border-radius: 8px;
+    letter-spacing: 0;
+  }
+  .barre .liens { display: flex; align-items: center; gap: 22px; }
+  .barre a.courriel { color: var(--texte-doux); text-decoration: none; font-size: 0.98rem; }
+  .barre a.courriel:hover { color: var(--marine); text-decoration: underline; }
+  .bouton {
+    display: inline-block;
+    background: var(--marine);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 0.98rem;
+  }
+  .bouton:hover { background: var(--marine-fonce); }
+
+  /* Accroche */
+  .hero { padding: 76px 0 64px; }
+  .hero .sur-titre {
+    margin: 0 0 18px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--marine);
+  }
+  h1 {
+    font-size: 2.6rem;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+    margin: 0 0 22px;
+    max-width: 22em;
+  }
+  .accroche { font-size: 1.16rem; color: var(--texte-doux); margin: 0 0 32px; max-width: 46em; }
+  .hero .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .hero .bouton { padding: 15px 28px; font-size: 1.05rem; }
+  .hero .garantie { color: var(--texte-doux); font-size: 0.98rem; margin: 0; }
+
+  /* Bande chiffres */
+  .bande {
+    background: var(--marine);
+    color: #ffffff;
+    padding: 52px 0;
+  }
+  .bande h2 { color: #ffffff; margin-bottom: 34px; }
+  .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .chiffre .nombre {
+    display: block;
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+  .chiffre p { margin: 0; color: #c3d2df; font-size: 0.99rem; }
+  .bande .conclusion {
+    margin: 36px 0 0;
+    padding-top: 26px;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    font-size: 1.08rem;
+    max-width: 46em;
+  }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  section.alterne { background: var(--fond-doux); }
+  .sur-titre-section {
+    margin: 0 0 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--marine);
+  }
+  h2 { font-size: 1.9rem; letter-spacing: -0.015em; line-height: 1.25; margin: 0 0 18px; font-weight: 800; }
+  .intro { color: var(--texte-doux); max-width: 44em; margin: 0 0 36px; }
+
+  /* Étapes */
+  .etapes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .etape {
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 28px 26px;
+    box-shadow: 0 1px 3px rgba(22, 50, 74, 0.05);
+  }
+  section.alterne .etape { background: var(--fond); }
+  .etape .numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--marine-doux);
+    color: var(--marine);
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+  }
+  .etape h3 { margin: 0 0 10px; font-size: 1.15rem; font-weight: 700; }
+  .etape p { margin: 0; color: var(--texte-doux); font-size: 0.99rem; }
+
+  /* Offre */
+  .offre-grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .offre-carte {
+    border: 1px solid var(--bordure);
+    border-top: 4px solid var(--marine);
+    border-radius: var(--rayon);
+    background: var(--fond);
+    padding: 28px 26px;
+  }
+  .offre-carte .valeur {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--marine);
+    margin-bottom: 8px;
+    line-height: 1.15;
+  }
+  .offre-carte p { margin: 0; color: var(--texte-doux); font-size: 0.99rem; }
+
+  /* Public visé */
+  .public-carte {
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 32px;
+    max-width: 760px;
+  }
+  section .public-carte { background: var(--fond); }
+  .public-carte p { margin: 0 0 14px; }
+  .public-carte ul { list-style: none; margin: 0 0 18px; padding: 0; }
+  .public-carte li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    color: var(--texte);
+  }
+  .public-carte li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--marine);
+    font-weight: 800;
+  }
+  .public-carte .note { color: var(--texte-doux); margin: 0; }
+
+  /* FAQ */
+  .faq { max-width: 820px; }
+  .faq details {
+    border-top: 1px solid var(--bordure);
+    padding: 4px 0;
+  }
+  .faq details:last-child { border-bottom: 1px solid var(--bordure); }
+  .faq summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 16px 34px 16px 0;
+    position: relative;
+    list-style: none;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--marine);
+  }
+  .faq details[open ] summary::after { content: "−"; }
+  .faq .reponse { margin: 0; padding: 0 0 18px; color: var(--texte-doux); max-width: 44em; }
+
+  /* Formulaire */
+  .form-carte {
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 36px;
+    max-width: 760px;
+    box-shadow: 0 1px 3px rgba(22, 50, 74, 0.05);
+  }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  form .plein { grid-column: 1 / -1; }
+  label { font-weight: 600; display: block; margin-bottom: 6px; font-size: 0.97rem; }
+  input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: var(--fond);
+    color: var(--texte);
+  }
+  input[type="text"]:focus, input[type="email"]:focus {
+    outline: 2px solid var(--marine);
+    outline-offset: 1px;
+    border-color: var(--marine);
+  }
+  .case { display: flex; gap: 10px; align-items: flex-start; }
+  .case input { margin-top: 5px; width: 17px; height: 17px; accent-color: var(--marine); }
+  .case label { font-weight: 400; margin: 0; }
+  button {
+    background: var(--marine);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 28px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  button:hover { background: var(--marine-fonce); }
+  .form-note { color: var(--texte-doux); margin: 20px 0 0; font-size: 0.98rem; }
+  .form-note a { color: var(--marine); }
+
+  /* Pied de page */
+  footer {
+    border-top: 1px solid var(--bordure);
+    padding: 30px 0;
+    color: var(--texte-doux);
+    font-size: 0.95rem;
+  }
+  footer .conteneur { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  footer p { margin: 0; }
+  footer .marque-pied { font-weight: 800; color: var(--marine); }
+  footer a { color: var(--marine); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  /* Mobile */
+  @media (max-width: 760px) {
+    body { font-size: 16px; }
+    .hero { padding: 52px 0 44px; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.55rem; }
+    section { padding: 52px 0; }
+    .chiffres, .etapes, .offre-grille { grid-template-columns: 1fr; gap: 24px; }
+    .bande { padding: 44px 0; }
+    form { grid-template-columns: 1fr; }
+    .public-carte, .form-carte { padding: 24px; }
+    .barre .liens { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="conteneur barre">
+    <span class="marque"><span class="sigle">TR</span>TarifRetour</span>
+    <div class="liens">
+      <a class="courriel" href="mailto:contact@tarifretour.com">contact@tarifretour.com</a>
+      <a class="bouton" href="#scan">Scan gratuit</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="conteneur">
+      <p class="sur-titre">Remboursement des tarifs IEEPA</p>
+      <h1>TarifRetour : les tarifs IEEPA payés aux États-Unis peuvent revenir aux PME canadiennes qui les ont payés.</h1>
+      <p class="accroche">Le 20 février 2026, la Cour suprême des États-Unis a invalidé les tarifs imposés sous l'IEEPA. Les droits perçus sous ce régime deviennent remboursables pour les entreprises qui les ont payés à l'importation. Encore faut-il avoir été l'importateur officiel, et encore faut-il déposer la demande correctement. TarifRetour repère les PME canadiennes admissibles et monte le dossier de remboursement pour elles.</p>
+      <div class="actions">
+        <a class="bouton" href="#scan">Demander mon scan gratuit</a>
+        <p class="garantie">Scan gratuit, sans engagement. 0 $ d'avance.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="bande">
+    <div class="conteneur">
+      <h2>Le problème, en chiffres</h2>
+      <div class="chiffres">
+        <div class="chiffre">
+          <span class="nombre">166 milliards $</span>
+          <p>de tarifs IEEPA ont été collectés par les douanes américaines avant la décision.</p>
+        </div>
+        <div class="chiffre">
+          <span class="nombre">1 PME sur 3</span>
+          <p>Selon la FCEI (avril 2026), environ le tiers des petites entreprises exportatrices canadiennes ont payé des tarifs américains, et 26 % d'entre elles étaient l'importateur officiel de leurs marchandises aux États-Unis.</p>
+        </div>
+        <div class="chiffre">
+          <span class="nombre">22 500 $</span>
+          <p>C'est le montant médian payé par ces entreprises, toujours selon la FCEI.</p>
+        </div>
+      </div>
+      <p class="conclusion">L'argent ne revient pas tout seul : sans demande formelle de l'importateur officiel, les sommes restent aux douanes américaines.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="conteneur">
+      <p class="sur-titre-section">Le processus</p>
+      <h2>Comment ça marche, en 3 étapes</h2>
+      <div class="etapes">
+        <div class="etape">
+          <span class="numero">1</span>
+          <h3>Le scan gratuit</h3>
+          <p>On vérifie, à partir des informations d'expédition de l'entreprise, si elle était bien l'importateur officiel (importer of record) de ses envois aux États-Unis et si des droits IEEPA ont été payés sur ces envois. Réponse claire : admissible ou non, et ordre de grandeur des sommes en jeu.</p>
+        </div>
+        <div class="etape">
+          <span class="numero">2</span>
+          <h3>Le dossier</h3>
+          <p>Si le scan est positif, on assemble la demande de remboursement avec les pièces douanières requises. Le dépôt officiel se fait ensuite par l'entreprise elle-même, ou par son courtier en douane, avec le dossier préparé.</p>
+        </div>
+        <div class="etape">
+          <span class="numero">3</span>
+          <h3>Le remboursement</h3>
+          <p>Les douanes américaines traitent la demande et versent le remboursement directement à l'entreprise. C'est seulement à ce moment que TarifRetour facture ses frais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alterne">
+    <div class="conteneur">
+      <p class="sur-titre-section">L'offre</p>
+      <h2>Simple, et sans risque pour l'entreprise</h2>
+      <div class="offre-grille">
+        <div class="offre-carte">
+          <span class="valeur">Gratuit</span>
+          <p>Scan d'admissibilité, sans engagement.</p>
+        </div>
+        <div class="offre-carte">
+          <span class="valeur">7 %</span>
+          <p>Frais de service : 7 % des sommes effectivement remboursées, seulement si un remboursement est obtenu.</p>
+        </div>
+        <div class="offre-carte">
+          <span class="valeur">0 $ d'avance</span>
+          <p>Si rien n'est remboursé, rien n'est dû.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="conteneur">
+      <p class="sur-titre-section">Admissibilité</p>
+      <h2>À qui ça s'adresse</h2>
+      <div class="public-carte">
+        <p>Aux PME canadiennes qui :</p>
+        <ul>
+          <li>vendent ou expédient leurs produits aux États-Unis ;</li>
+          <li>étaient l'importateur officiel de leurs envois (le nom de l'entreprise figure comme importer of record sur les entrées douanières américaines) ;</li>
+          <li>ont payé des droits de douane américains en 2025 ou 2026 sur ces envois.</li>
+        </ul>
+        <p class="note">Les entreprises qui laissaient leur client américain ou un intermédiaire importer en leur nom ne sont généralement pas admissibles : le scan gratuit sert justement à trancher cette question avant tout effort.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alterne">
+    <div class="conteneur">
+      <p class="sur-titre-section">FAQ</p>
+      <h2>Questions fréquentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Le scan est vraiment gratuit ?</summary>
+          <p class="reponse">Oui. Le scan dit si l'entreprise est admissible et donne un ordre de grandeur. Aucune facture n'existe avant un remboursement réel.</p>
+        </details>
+        <details>
+          <summary>Que se passe-t-il si la demande est refusée ?</summary>
+          <p class="reponse">Aucun frais. Les 7 % ne s'appliquent qu'aux sommes effectivement remboursées.</p>
+        </details>
+        <details>
+          <summary>Faut-il changer de courtier en douane ?</summary>
+          <p class="reponse">Non. Le dossier se monte avec les documents existants, et le courtier actuel de l'entreprise peut rester impliqué du début à la fin.</p>
+        </details>
+        <details>
+          <summary>Quels documents faut-il fournir pour le scan ?</summary>
+          <p class="reponse">Le nom légal de l'entreprise, la période des envois aux États-Unis, et, si possible, un exemple de document d'entrée douanière américaine (formulaire 7501 ou relevé du courtier). Le scan part de là.</p>
+        </details>
+        <details>
+          <summary>Combien de temps prend un remboursement ?</summary>
+          <p class="reponse">Les délais de traitement des douanes américaines varient selon les dossiers. Le scan donne une fourchette réaliste selon la situation de l'entreprise, sans promesse de date.</p>
+        </details>
+        <details>
+          <summary>Les données de l'entreprise restent-elles confidentielles ?</summary>
+          <p class="reponse">Oui. Les informations transmises servent uniquement au scan et, le cas échéant, au dossier de remboursement.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="scan">
+    <div class="conteneur">
+      <p class="sur-titre-section">Passer à l'action</p>
+      <h2>Demander mon scan gratuit</h2>
+      <p class="intro">Quelques informations suffisent pour démarrer le scan. Réponse claire : admissible ou non, et ordre de grandeur des sommes en jeu.</p>
+      <div class="form-carte">
+        <form action="https://formsubmit.co/contact@tarifretour.com" method="post">
+          <input type="hidden" name="_subject" value="Demande de scan gratuit : TarifRetour">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div>
+            <label for="entreprise">Nom de l'entreprise</label>
+            <input type="text" id="entreprise" name="entreprise" required>
+          </div>
+          <div>
+            <label for="ville">Ville</label>
+            <input type="text" id="ville" name="ville">
+          </div>
+          <div>
+            <label for="contact">Personne contact</label>
+            <input type="text" id="contact" name="contact" required>
+          </div>
+          <div>
+            <label for="courriel">Courriel professionnel</label>
+            <input type="email" id="courriel" name="email" required>
+          </div>
+          <div class="plein">
+            <label for="periode">Période des envois aux États-Unis</label>
+            <input type="text" id="periode" name="periode" placeholder="Par exemple : mars 2025 à janvier 2026">
+          </div>
+          <div class="plein case">
+            <input type="checkbox" id="importateur" name="importateur_officiel" value="oui">
+            <label for="importateur">L'entreprise était l'importateur officiel de ses envois (si connu)</label>
+          </div>
+          <div class="plein">
+            <button type="submit">Demander mon scan gratuit</button>
+          </div>
+        </form>
+        <p class="form-note">On peut aussi écrire directement à <a href="mailto:contact@tarifretour.com">contact@tarifretour.com</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="conteneur">
+    <p><span class="marque-pied">TarifRetour</span>, tarifretour.com</p>
+    <p>Contact : <a href="mailto:contact@tarifretour.com">contact@tarifretour.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
